@@ -1,0 +1,62 @@
+{
+  "slug": "wire-o",
+  "name": "Doble Paso",
+  "mark": "≋",
+  "category": "Encuadernación · doble alambre",
+  "title": "Calculadora de diámetro Wire-O según grosor y paso",
+  "headline": "¿Qué Wire‑O necesitas?",
+  "desc": "Mide tu bloque con las tapas y encuentra el diámetro interior compatible con el paso de tu perforadora.",
+  "hint": "Mide el lomo en milímetros. Elige ambos pasos solo si dispones de los dos troqueles.",
+  "label": "Alambre recomendado",
+  "method": "Buscamos la primera fila del paso elegido cuyo grosor máximo alcance tu medida. Usamos la gama de <a href=\"https://www.arkiplot.com/archivos/_docs/wireos-informacion.pdf#page=2\">Arkiplot, fichas F34 y F35</a>. Hay otras gamas, especialmente de diámetros pequeños en paso 2:1.",
+  "example": "Con un bloque de 8 mm, la fila de 9,5 mm se queda corta porque admite hasta 7,5 mm. La siguiente admite 9 mm. Elige 11,1 mm de diámetro interior si perforas a 3:1.",
+  "faq": [
+    [
+      "¿Sirve contar hojas?",
+      "Solo como aproximación. Dos bloques con el mismo número de hojas pueden variar por gramaje, laminado, bolsillos y tapas. Mide el ejemplar terminado."
+    ],
+    [
+      "¿Qué significa 3:1?",
+      "Tres perforaciones por pulgada. La distancia entre centros consecutivos es 25,4 ÷ 3, aproximadamente 8,47 mm."
+    ],
+    [
+      "¿Puedo cambiar a 2:1 después de perforar?",
+      "Los centros dejan de coincidir. Haz una prueba en un recorte antes de perforar las hojas definitivas. Si ya están perforadas, busca un consumible del mismo paso."
+    ]
+  ],
+  "guides": [
+    {
+      "key": "medir-lomo",
+      "title": "Cómo medir un lomo con tapas",
+      "desc": "Evita que un laminado o un bolsillo te hagan elegir un diámetro pequeño.",
+      "first": "Prepara un bloque representativo",
+      "one": "Reúne las cubiertas, el papel y las separaciones en el orden final. Si haces varias copias, selecciona una que lleve todos los extras. Alinea el canto que vas a perforar dando dos golpes suaves sobre una mesa.",
+      "second": "Toma tres medidas",
+      "two": "Mide cerca de ambos extremos y en el centro con un calibre sin apretar. Con una regla, sujeta dos cartones rígidos a los lados, lee la distancia exterior y resta el grosor de los cartones auxiliares. Conserva la mayor lectura.",
+      "example": "Si lees 7,3, 7,5 y 7,8 mm, introduce 7,8 mm. En 3:1 pasarás de 9,5 a 11,1 mm. Cierra una muestra y gira las páginas interiores antes de preparar toda la tirada.",
+      "table": ""
+    },
+    {
+      "key": "tabla-wire-o",
+      "title": "Tabla Wire-O de diámetros y pasos",
+      "desc": "Lee los límites de grosor y comprueba el paso sin depender del tamaño de la hoja.",
+      "first": "Identifica la separación",
+      "one": "Sobre una tira perforada mide desde el centro del primer agujero hasta el centro del séptimo. Hay seis intervalos. Unos 50,8 mm apuntan a 3:1 y unos 76,2 mm a 2:1. Verifica la inscripción de la máquina.",
+      "second": "Lee la columna adecuada",
+      "two": "Localiza primero el paso. Dentro de ese grupo baja hasta la primera fila que soporte el grosor medido. El diámetro interior es la medida de compra. Verifica también la longitud del peine y la capacidad de cierre.",
+      "example": "Un bloque de 12 mm entra justo en 14,3 mm a 3:1. Con 12,1 mm, la primera opción de esta tabla cambia a 15,9 mm y paso 2:1. El salto obliga a revisar el troquel.",
+      "table": "<table><caption>Doble alambre · selección por grosor</caption><thead><tr><th scope=\"col\">Paso</th><th scope=\"col\">Bloque máx. (mm)</th><th scope=\"col\">Interior (mm)</th></tr></thead><tbody><tr><td>3:1</td><td>3</td><td>4,8</td></tr><tr><td>3:1</td><td>4,5</td><td>6,4</td></tr><tr><td>3:1</td><td>6</td><td>7,9</td></tr><tr><td>3:1</td><td>7,5</td><td>9,5</td></tr><tr><td>3:1</td><td>9</td><td>11,1</td></tr><tr><td>3:1</td><td>10,5</td><td>12,7</td></tr><tr><td>3:1</td><td>12</td><td>14,3</td></tr><tr><td>2:1</td><td>13,5</td><td>15,9</td></tr><tr><td>2:1</td><td>16</td><td>19</td></tr><tr><td>2:1</td><td>19</td><td>22,2</td></tr><tr><td>2:1</td><td>22</td><td>25,4</td></tr><tr><td>2:1</td><td>25</td><td>28,6</td></tr><tr><td>2:1</td><td>28</td><td>31,8</td></tr><tr><td>2:1</td><td>34</td><td>38,1</td></tr></tbody></table>"
+    }
+  ],
+  "fields": [
+    [
+      "Grosor con tapas (mm)",
+      8,
+      0.1,
+      100
+    ],
+    [
+      "Paso de la perforadora"
+    ]
+  ]
+}
